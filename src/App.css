@@ -1,0 +1,218 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.parent {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8%;
+  flex-wrap: wrap; /* responsive ke liye wrap */
+}
+
+/* ===== FRONT CARD ===== */
+.front-card {
+  width: 340px;
+  max-width: 90vw; /* responsive width */
+  background-color: white;
+  border: 1px solid rgba(128, 128, 128, 0.726);
+  padding: 15px 15px 0;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TOP LOGOS ===== */
+.top-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.vu-logo,
+.gov-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+/* ===== STUDENT IMAGE ===== */
+.stud-image-container {
+  display: flex;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+.stud-image {
+  width: 140px;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid black;
+}
+
+/* ===== NAME ===== */
+.stud-name {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* ===== LINE ===== */
+.seperator {
+  height: 3px;
+  background-color: maroon;
+  border: none;
+  margin: 8px 0;
+}
+
+/* ===== FIELD ===== */
+.field {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px;
+}
+
+/* ===== ID ===== */
+.stud-id {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* ===== INFO BAR ===== */
+.info {
+  background-color: maroon;
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 1px;
+  padding: 8px 0px;
+  font-weight: bold;
+  margin: 0 -15px;
+}
+
+/* ===== BACK CARD ===== */
+.back-card {
+  width: 340px;
+  max-width: 90vw;
+  background-color: rgba(250, 238, 230, 0.466);
+  border: none;
+  padding: 15px 15px 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== PARAGRAPHS ===== */
+.instruction,
+.lostNote {
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.validity {
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ===== SIGNATURE BOX ===== */
+.signature-box {
+  width: 150px;
+  height: 90px;
+  border: 2px solid black;
+  text-align: center;
+  padding: 10px;
+  margin: 0 auto 50px; 
+}
+
+.sig-img {
+  display: block;
+  margin: 0 auto;
+  width: 120px;
+}
+
+.signature-box p {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ===== LOST NOTE ===== */
+.lostNote {
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+/* ===== INFORMATION ===== */
+.information {
+  background-color: black;
+  color: rgba(255, 255, 255, 0.644);
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+  padding: 8px 0px;
+  font-weight: bold;
+  margin: 0 -15px -20px;
+}
+.uni{
+  color: white;
+}
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 768px) {
+  .parent {
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .front-card,
+  .back-card {
+    width: 90%;
+  }
+
+  .stud-name {
+    font-size: 24px;
+  }
+
+  .field {
+    font-size: 18px;
+  }
+
+  .stud-id {
+    font-size: 16px;
+  }
+
+  .note,
+  .validity,
+  .lostNote {
+    font-size: 15px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+  }
+
+  .signature-box {
+    width: 130px;
+    height: 80px;
+    margin-bottom: 35px;
+  }
+
+  .sig-img {
+    width: 100px;
+  }
+}
